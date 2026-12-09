@@ -1,20 +1,20 @@
 {
-  "name": "mkdocs_rss_plugin",
-  "package": "mkdocs-rss-plugin",
-  "version": "1.0.0",
-  "title": "مكتبة mkdocs_rss_plugin — مكتبة mkdocs_rss_plugin للغة APL للغة APL",
-  "description": "مكتبة mkdocs_rss_plugin للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_rss_plugin.",
-  "entry": "mkdocs_rss_plugin_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mkdocs-rss-plugin"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mkdocs_rss_plugin"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_rss_plugin"
+ "name": "mkdocs_rss_plugin",
+ "package": "mkdocs-rss-plugin",
+ "version": "1.0.0",
+ "title": "مكتبة mkdocs_rss_plugin للغة APL",
+ "description": "مكتبة mkdocs_rss_plugin للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_rss_plugin.",
+ "entry": "mkdocs_rss_plugin_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mkdocs-rss-plugin"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mkdocs_rss_plugin"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_rss_plugin"
 }

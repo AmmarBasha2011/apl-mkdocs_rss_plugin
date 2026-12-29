@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة mkdocs_rss_plugin للغة APL
 
 مكتبة mkdocs_rss_plugin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mkdocs_rss_plugin`.
